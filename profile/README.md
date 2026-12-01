@@ -21,7 +21,8 @@ and Mathematical Software Communities." It was created in October 2024 with the 
 * [building a professional, respectful, inclusive community](https://groups.google.com/g/sage-devel/c/xBzaINHWwUQ),
 * [empowering Sage users to participate in the scientific Python ecosystem](https://github.com/passagemath/passagemath/issues/248) by publishing packages,
 * developing a port to WebAssembly ([Pyodide](https://pyodide.org/en/stable/), [emscripten-forge](https://emscripten-forge.org/)) for serverless deployment with Javascript,
-  - passagemath 10.8.1 (February 2026) published the first packages in the prefix.dev [emscripten-forge channels](https://prefix.dev/channels/@emscripten-forge/4x),
+  - passagemath 10.8.1 (February 2026) published the first Wasm32 packages in the prefix.dev [emscripten-forge channels](https://prefix.dev/channels/@emscripten-forge/4x),
+  - passagemath 10.8.13 (November 2026) published the first Wasm64 packages in the prefix.dev [emscripten-forge/6x channel](https://prefix.dev/channels/@emscripten-forge/6x),
 * developing a [native Windows port](https://github.com/passagemath/passagemath/issues/1044),
   - passagemath 10.6.1 (July 2025) published the first pip-installable wheel packages for native Windows on x86_64,
   - passagemath packages became available in the [MSYS2 software distribution](https://packages.msys2.org/search?t=pkg&q=passagemath) in November 2025.
