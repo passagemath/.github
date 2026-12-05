@@ -33,7 +33,7 @@ Moreover, the passagemath project:
 * periodically merges the compatible changes from the SageMath project,
   - passagemath 10.8.1 merged SageMath 10.9.beta3 (January 2026),
 * integrates additional mathematical software,
-  - notably Macaulay2, a full set of GAP packages, and the Combinatorial Matrix Recognition library,
+  - notably Macaulay2, a full set of GAP packages, the Combinatorial Matrix Recognition library, the CAS Mathilda, and the Gröbner basis code grobx,
 * curates a library of Sage user packages.
 
 [Full documentation](https://passagemath.org/docs/latest/html/en/index.html) is available online.
