@@ -29,6 +29,7 @@ and Mathematical Software Communities." It was created in October 2024 with the 
 
 Moreover, the passagemath project:
 
+* makes stable releases of the Sage library, shipping backported bug fixes from Sage development,
 * provides a stable, frequently updated version of the Sage distribution,
 * periodically merges the compatible changes from the SageMath project,
   - passagemath 10.8.1 merged SageMath 10.9.beta3 (January 2026),
