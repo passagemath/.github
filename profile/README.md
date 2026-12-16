@@ -49,8 +49,7 @@ Subsystem for Linux or virtualization.
 
 Complete sets of binary wheels are provided on PyPI for Python versions 3.11.x-3.14.x
 for Linux and macOS, both for the x86_64 and ARM architectures. The Linux wheels
-are also suitable for use within Windows Subsystem for Linux (WSL). Python 3.10.x
-is still supported by the passagemath-10.6.x series.
+are also suitable for use within Windows Subsystem for Linux (WSL).
 
 Binary wheels for native Windows (x86_64, ARM) are gradually being made available since the passagemath
 10.6.x series; see [Using the modularized distributions](https://github.com/passagemath/passagemath?tab=readme-ov-file#modularized-distributions).
